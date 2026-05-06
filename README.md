@@ -1,4 +1,4 @@
-# Archipiélago Disemejante - Documentación y Formalismo
+# Disemejanza - Documentación y Formalismo
 
 Repositorio de trabajo del marco conceptual y operativo desarrollado en el proyecto **Archipiélago Disemejante**. Contiene documentos académicos, formalizaciones técnicas y puentes conceptuales sobre cognición distribuida humano-IA, verificación estática de no-alucinación y métricas de calidad relacional.
 
